@@ -1,1 +1,1 @@
-python("Mennääks metsään?")
+print("Mennääks metsään?")
