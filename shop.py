@@ -1,0 +1,1 @@
+print("paskaa paskaa paskaa")
