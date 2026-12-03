@@ -1,0 +1,1 @@
+print("Tekoäly on paskaa")
