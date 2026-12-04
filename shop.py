@@ -1,3 +1,3 @@
-print("paskaa paskaa paskaa")
+print("Tämä ei ole kauppa.")
 
-print("Hhh")
+print("Ceci n'est pas une shop.")
